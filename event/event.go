@@ -18,8 +18,12 @@ type General struct {
 
 // Predefined general events.
 var (
-	UnknownEvent = General{Event: 0} // UnknownEvent represents an unknown event
-	DestroyEvent = General{Event: 1} // DestroyEvent represents a destroy event
+	UnknownEvent       = General{Event: 0} // UnknownEvent represents an unknown event
+	DestroyEvent       = General{Event: 1} // DestroyEvent represents a destroy event
+	MotionEnterEvent   = General{Event: 2} // MotionEnterEvent represents a motion enter event
+	MotionLeaveEvent   = General{Event: 3} // MotionLeaveEvent represents a motion leave event
+	KeyboardEnterEvent = General{Event: 4} // MotionEnterEvent represents a keyboard enter event
+	KeyboardLeaveEvent = General{Event: 5} // MotionLeaveEvent represents a keyboard leave event
 )
 
 // Configure represents a window configuration event.
